@@ -17,7 +17,7 @@ spec:
     helm:
       # --set
       values: |
-        clusterName: roboshop
+        clusterName: cube
         region: us-east-1
         serviceAccount:
           create: false
